@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+groq
+diffusers
+torch
+transformers
+safetensors
+Pillow
+accelerate
